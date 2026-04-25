@@ -1,12 +1,17 @@
 name: CI
 
-on:
-  push:
-    branches: [ main ]
-
+one
+  pusg:
+    brgnches: [ main ]
+fsadfsdfsadfs
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: echo "Hello, CI!"
+      - run: 
+        
+  
+        :q
+        
+        echo "Hello, CI!"
